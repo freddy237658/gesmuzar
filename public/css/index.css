@@ -1,0 +1,210 @@
+body {
+    font-family: Arial, sans-serif;
+    overflow: scroll;
+}
+html{
+  overflow: scroll;
+}
+.message{
+  width: 85%;
+  height: 200px;
+  position: absolute;
+  bottom: 0;
+  margin-left: 220px;
+  display: flex;
+}
+.message .texte{
+         margin-top: 10px;
+}
+.message .reponse{
+  margin-left: 200px;
+  margin-top: 10px;
+
+}
+
+textarea{
+  background-color: #333;
+  width: 500px;
+  height: 120px;
+  border-radius: 20px;
+  outline: none;
+  color: #fff;
+}
+.message{
+  display: flex;
+  flex-direction: column;
+  background-color: #007BFF;
+  width: 480px;
+  height: 160px;
+  margin-bottom: 100px;
+  background-color: transparent;
+  margin-left: 330px;
+}
+.message img{
+  width: 120px;
+  height: 70px;
+  margin-top: 70px;
+  margin-left: 160px;
+  cursor: pointer;
+
+}
+.message img:hover{
+  transform:scale(1.1);
+  transition: 0.4s ease-in-out;
+}
+.message p{
+  position: absolute;
+  left: 0;
+   top: 0;
+}
+
+#message{
+   position: absolute;
+   bottom: 80px;
+   margin-left: 330px;
+
+}
+#message nav{
+  position: absolute;
+  bottom: 10px;
+  right: 8px;
+ 
+}
+#message nav button{
+  border-radius: 5px;
+  font-weight: bold;
+  color: #fff;
+  border: none;
+  padding: 5px;
+}
+
+.gauche{
+  position: absolute;
+  background-color:transparent;
+  top: 270px;
+  left: 300px;
+  height: 400px;
+  width: 600PX;
+
+}
+.gauche h1{
+  color: #ddd !important; 
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: 40px;
+  margin-right: 80px;
+}
+form input{
+  width: 250px;
+  margin-left: 20px;
+  outline: none;
+}
+form .nav1 .nav2 .nav3{
+  display: flex;
+}
+form select{
+  width: 250px;
+  height: 30px;
+  margin-left: 23px;
+  border-radius: 6px;
+  outline: none;
+
+}
+.nav4 .reset{
+  background-color: red;
+  height: 40px;
+  border: none;
+  font-weight: bold;
+  color: #fff;
+}
+
+.calendar {
+    width: 320px;
+    margin: 0 ;
+    text-align: center;
+    position:absolute;
+    left:920px;
+    bottom:240px;
+
+}
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.calendar-header button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+.calendar-header button:hover {
+    background-color: #0056b3;
+}
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+    margin-top: 10px;
+}
+.calendar-days div {
+    padding: 10px;
+    background-color: #f0f0f0;
+    border: 1px solid #ddd;
+}
+.calendar-days .day-name {
+    font-weight: bold;
+}
+#prevMonth{
+    background-color:red !important;
+}
+
+
+
+.sidebar-list-item {
+    position: relative;
+  }
+  
+  .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #fff;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  }
+  
+  .dropdown-menu li {
+    padding: 8px 16px;
+  }
+  
+  .dropdown-menu li a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+  }
+  
+  .dropdown-menu li a:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .sidebar-list-item:hover .dropdown-menu {
+    display: block;
+  }
+  p {
+    margin: 0 ;
+    text-align: center;
+    position:absolute;
+    left:290px;
+    bottom:450px;
+    font-size: 40px;
+    font-family: Arial, sans-serif;
+    color:white !important;
+     top: 120px;
+}
